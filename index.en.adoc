@@ -1,13 +1,17 @@
-= GBIF Document Template
-Author One <communication@gbif.org>; Author Two
+= Handbook for GBIF Regional Support Teams 
+:authorcount: 2
+:author_1: GBIF Secretariat
+:author_2: GBIF Regional Support Support Teams
 :toc: left
 :toclevels: 3
 :numbered:
 ifdef::git-metadata-tag[:revnumber: {git-metadata-tag}]
-ifndef::git-metadata-tag[:revnumber: {git-metadata-branch}-{git-metadata-sha-short}]
-:revdate: {git-metadata-date} {git-metadata-time} {git-metadata-timezone}
+ifndef::git-metadata-tag[:revnumber: (Draft) {git-metadata-sha-short}]
+:revdate: {git-metadata-date}
 :title-page-background-image: image::img/web/photo.jpg[position=top center]
 :license: https://creativecommons.org/licenses/by-sa/4.0/
+// CSS rule override
+:docinfo: shared-head
 
 ifdef::backend-html5[]
 languageLinks:combined[]
@@ -17,20 +21,16 @@ endif::backend-html5[]
 
 include::colophon.en.adoc[]
 
-include::preface.en.adoc[]
-
 :sectnums:
 
 include::100.en.adoc[]
 
 include::200.en.adoc[]
 
-:sectnums!:
+include::300.en.adoc[]
 
-include::afterword.en.adoc[]
+include::400.en.adoc[]
 
-include::appa.en.adoc[]
+include::500.en.adoc[]
 
-include::glossary.en.adoc[]
-
-include::bibliography.en.adoc[]
+include::600.en.adoc[]

@@ -11,6 +11,21 @@
 
 === Values
 
+[[box-1]]
+****
+_Box 1: GBIF’s values_
+
+*Trust* and *Transparency*: Expectations that all decisions and processes are open; that data is properly attributed and of the highest-possible quality; and that infrastructures are robust, documented and persistent
+
+*Collaboration* and *Collective Benefit*: A recognition that only through a spirit of cooperation can we fulfil GBIF’s mission by sharing skills, data, tools and experiences, avoiding duplication, and growing a global community of practice
+
+*Diversity* and *Inclusiveness*: A commitment to engage and welcome people of all nationalities, cultures, genders and backgrounds while recognizing all contributions to our global community
+
+*Innovation*: An ambition to lead by example in advancing open science and data services and in adopting novel techniques for collaboration and learning, recognizing that simplicity is often the best means of reaching our goals
+
+*Integrity*: An assurance that professional norms and scientific integrity are respected; and that data-sharing safeguards the rights of indigenous peoples and local communities as well as potential risks to sensitive species
+****
+
 === Code of conduct
 
 === Relationship to the Regional Representatives and Nodes Steering Group

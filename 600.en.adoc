@@ -1,2 +1,12 @@
 [[short-id-for-section]]
-== Section/chapter title
+== Handover between team members 
+
+Whenever a regional support contractor is preparing to transition out of their role, they must ensure the continuity of the various initiatives and engagement activities in which they are involved.
+
+As part of this process, they should hand over all important information related to their GBIF work to the remaining team members, ideally during a dedicated handover meeting with the team and, where relevant, staff members of the GBIF Secretariat overseeing their work. During this meeting, particular attention should be given to immediate actions and follow-up activities that need to be addressed by the remaining team members.
+
+To facilitate this process, all email communications with the community (e.g. nodes, data holders, data publishers, and data users) should be copied to the regional support team's shared mailbox to enable other team members to provide any necessary follow-up (See communication tools section)
+Documents related to the activities of the regional support team should also be copied to the shared Google folder created for the team by the GBIF Secretariat.
+
+Following the end of their contract, regional support team members may retain access to all relevant systems and platforms for up to one month to facilitate the handover process with their team. After this period, the GBIF Secretariat will remove their permissions to all systems and platforms directly associated with the regional support role. This includes access to the GBIF email account, the regional support team Zoom account, the GBIF Slack workspace, and GBIF Google Drive folders and documents, as well as any specific permissions granted on GRSciColl and GBIF GitHub repositories.
+

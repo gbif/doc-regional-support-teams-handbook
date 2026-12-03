@@ -32,6 +32,17 @@ When organizing training events, please follow this suggested workflow:
 ****
 _Box 3: Training workshop timeline_
 
+| **Phase**                                | **Weeks** | **Weeks after cycle start** |
+|------------------------------------------|-----------|-----------------------------|
+| Team & comms prep                        | 3         | 0                           |
+| Applications open                        | 2         | 3                           |
+| Selection & confirmation                 | 2         | 5                           |
+| Participant prep                         | 2         | 7                           |
+| Workshop week                            | 1         | 9                           |
+| Assignments, workshop eval, certificates | 2         | 10                          |
+| Grading & badges                         | 4         | 12                          |
+| **Total cycle length (weeks)**           | **16**    |                             |
+
 ****
 
 === Tailored online training sessions and webinars

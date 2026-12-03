@@ -15,6 +15,10 @@ As regional activities expanded—particularly around GBIF’s capacity developm
 
 === About your work with the GBIF community
 
+As a member of a regional support team, you are part of a global network of individuals and institutions committed to improving access to biodiversity data for science, policy, and conservation. Your role supports the GBIF community at a unique intersection—between Participant nodes, regional representatives of the Nodes Committee, funded project teams, biodiversity data holders and users, and the Secretariat. 
+Your contributions help strengthen regional connectivity, ensure knowledge and resources flow effectively within and across regions, and provide practical support that enables GBIF activities to be more inclusive and effective. Your work will contribute to regional capacity development, and you will need to balance requests for support from your existing network and local partners with your efforts to engage new institutions and individuals from less active parts of the region.
+Importantly, your work also helps bring visibility to regional perspectives, ensuring that diverse voices and contexts are reflected in GBIF’s strategies and priorities. By sharing your regional experience and knowledge, you help ensure that efforts across the network are well-coordinated, complementary, and responsive to evolving needs—and strong, consistent communication is essential to making that coordination possible.
+
 === Values
 
 GBIF’s network comes together around shared values that form part of our strategic framework. These values guide how we work across our community (Box 1).
@@ -36,4 +40,9 @@ _Box 1: GBIF’s values_
 
 === Code of conduct
 
+The https://www.gbif.org/code-of-conduct[code of conduct for GBIF activities^], endorsed by the GBIF Executive Committee, applies to “speakers, staff, volunteers, attendees, visitors and other business collaborators” and is, therefore, an important reference for your work.
+
 === Relationship to the Regional Representatives and Nodes Steering Group
+
+As a support team member, you do not hold a governance role, but your work directly contributes to the region’s effectiveness by supporting its activities and coordination, particularly in countries that do not yet have Participant nodes.
+You are expected to work in close communication with the elected regional representatives, who provide guidance on regional priorities and act as the key liaisons to the NSG. The GBIF Secretariat’s Community and Capacity team (C&C team) can assist in establishing or maintaining communication as needed and can help ensure that your efforts are aligned with ongoing work at the regional and global levels.

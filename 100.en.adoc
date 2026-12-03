@@ -11,6 +11,8 @@ This document serves as a reference for members of GBIF regional support teams. 
 
 === Values
 
+GBIF’s network comes together around shared values that form part of our strategic framework. These values guide how we work across our community (Box 1).
+
 [[box-1]]
 ****
 _Box 1: GBIF’s values_

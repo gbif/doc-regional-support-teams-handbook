@@ -5,8 +5,8 @@ In your role, you will often be responsible for providing technical support with
 
 You are encouraged to keep yourself up to date with the on-going GBIF developments by participating in the https://discourse.gbif.org/tag/nodessupporthour/2[Technical Support Hour for Nodes^] and https://www.gbif.org/data-use-club[Data Use Club^] sessions where these cover topics that you are not already familiar with. Note that you should balance your participation in these sessions with your other work priorities, particularly as sessions are also recorded and available online. It is helpful to be familiar with the previous topics and videos so that you can redirect others from the community to them where needed. They are available here:
 
-* Data Use Club: [https://www.gbif.org/data-use-club^]
-* Technical Support Hour for Nodes: [https://vimeo.com/showcase/10095350^]
+* Data Use Club: https://www.gbif.org/data-use-club
+* Technical Support Hour for Nodes: https://vimeo.com/showcase/10095350
 
 Additionally, you should be familiar with our https://techdocs.gbif.org[technical documentation^] (which includes technical details on data publishing, data use, GBIF data interpretation, and the API). The https://data-blog.gbif.org/[GBIF Data Blog^] also contains many helpful articles that can be useful references when providing technical assistance.
 
@@ -81,11 +81,11 @@ Technical support installing and providing software updates for regional IPTs wi
 
 The following regions now have a regional IPT:
 
-Africa: https://cloud.gbif.org/africa/
-Asia: https://cloud.gbif.org/asia/
-LAC: https://cloud.gbif.org/lac/
-ECA: https://cloud.gbif.org/eca/
-Oceania: https://cloud.gbif.org/oceania/
+* Africa: https://cloud.gbif.org/africa/
+* Asia: https://cloud.gbif.org/asia/
+* LAC: https://cloud.gbif.org/lac/
+* ECA: https://cloud.gbif.org/eca/
+* Oceania: https://cloud.gbif.org/oceania/
 
 As regional support team members, you will be administrators for the appropriate regional IPT alongside other administrators that may include Node managers, GBIF mentors, and regional representatives/deputies. Other administrators have agreed to take on the administration responsibility as a service as part of their participation in the community of practice. This is not tied to any current, formal role in the network, and can be considered a voluntary role.
 
@@ -115,7 +115,7 @@ GBIF maintains the https://scientific-collections.gbif.org[Global Registry of Sc
 
 A https://github.com/gbif/collection-mobilization[Collection Mobilization Repository^] is maintained in GitHub by all involved (including regional support teams and other GRSciColl editors)  to track updates and to coordinate data mobilization. Each issue corresponds to an individual institutional entry in GRSciColl. When updating and supporting data mobilization through this repository, follow this workflow:
 
-* You should start by selecting and assigning yourself to a GitHub issue and the corresponding GRSciColl entry that you want  to work on from your region. You can check with [scientific-collections@gbif.org] whether the institution you want to work on is from a country within your permission scope.
+* You should start by selecting and assigning yourself to a GitHub issue and the corresponding GRSciColl entry that you want  to work on from your region. You can check with scientific-collections@gbif.org whether the institution you want to work on is from a country within your permission scope.
 * Then you should update the information about the institution and their collections based on their webpage or other online sources directly in the GRSciColl registry. If no information is found online, you can invite the contacts of the institutions  to suggest an update to their entries or even to verify the existing information. You should note the changes made to the existing data in the respective GitHub issue as comments.
 * Next you should verify whether the institution is already a GBIF publisher and if they have published their collection data to GBIF. If not, you should establish a contact with the institution and invite them to share their data through GBIF. Templates are available for this. You can also make contact with institutions that are already GBIF data publishers to encourage them to share more data if possible. You are expected to provide any technical support needed if the institution needs help to understand the process of publishing in GBIF or support with further data mobilization.
 * You should assign appropriate labels to the institutional entries in the GitHub Collection Mobilization repository based on their data mobilization and digitization status. If the institutions agree to publish their collections to GBIF, you should track the data mobilization efforts and progress through the https://github.com/gbif/data-mobilization[GBIF Data Mobilization Repository^].

@@ -11,3 +11,22 @@ As a regional support contractor, your work complements the efforts of node mana
 * Supporting regional events, such as nodes meetings, workshops, or outreach activities, both online and in person where funding allows
 * Identifying potential contacts, institutions, or networks that could lead to formal GBIF Participation, especially in countries not currently part of the network
 * Raising visibility of regional activities by sharing news, collecting success stories, and highlighting achievements through GBIF channels
+
+*Technical Support and Helpdesk*
+
+* Providing helpdesk support and first-line technical assistance on data mobilization and publishing within your target region, in collaboration with relevant nodes and the Secretariat
+* Co-administering regional IPT instances, offering user support and maintaining access to publishing infrastructure
+* Assisting with updates to https://scientific-collections.gbif.org/[GRSciColl^], in coordination with the Secretariat, nodes, and other editors
+
+*Training and Capacity Development*
+
+* Contributing to training and capacity development, including organizing workshops, translating materials, and supporting delivery of GBIF training
+* Mentoring project teams implementing funded projects, such as through the https://www.gbif.org/bid[Biodiversity Information for Development^] (BID) programme, helping implement data mobilization plans and address technical challenges
+* Promoting sustained engagement by identifying and supporting mentors, trainers, reviewers and biodiversity data ambassadors
+* Providing strategic input on capacity needs and contributing to future planning for regional community development
+
+*Reporting and Coordination*
+
+* Submitting bi-monthly progress reports and participating in regular coordination calls and knowledge-sharing events with the Secretariat and/or other contractors
+* Proposing agenda items for coordination meetings to ensure regional priorities are reflected
+* Coordinating all reporting and communication through the C&C team at the GBIF Secretariat

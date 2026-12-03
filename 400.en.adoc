@@ -73,11 +73,7 @@ In supporting dataset review, you should refer to the https://www.gbif.org/data-
 
 Regional cloud-hosted IPTs were established as part of the 2019 work plan, Activity 1d “Develop helpdesk services for new data publishers using cloud-hosted IPT installations, managed by volunteer mentors experienced in data publishing”. The following was discussed and agreed to by the NSG:
 
-_"It is not the responsibility of the regional representative or the deputy regional representative to be the administrator of a regional IPT, however, they can help their region determine if a regional IPT is necessary within the region. It will be up to the region to decide who within their region should be the administrator(s) for a regional IPT.
- 
-An administrator should be appointed before requesting a regional IPT to be set up. The administrator of an IPT has responsibility for setting up user accounts, adding organizations as registered publishers, registering datasets, and ensuring that users of the IPTs are provided with necessary publishing support via the regional helpdesk support networks. The idea is to teach users how to use the IPT, not to do the publishing for them.
- 
-Technical support installing and providing software updates for regional IPTs will be provided by the Secretariat Informatics team."_
+_"It is not the responsibility of the regional representative or the deputy regional representative to be the administrator of a regional IPT, however, they can help their region determine if a regional IPT is necessary within the region. It will be up to the region to decide who within their region should be the administrator(s) for a regional IPT. An administrator should be appointed before requesting a regional IPT to be set up. The administrator of an IPT has responsibility for setting up user accounts, adding organizations as registered publishers, registering datasets, and ensuring that users of the IPTs are provided with necessary publishing support via the regional helpdesk support networks. The idea is to teach users how to use the IPT, not to do the publishing for them. Technical support installing and providing software updates for regional IPTs will be provided by the Secretariat Informatics team."_
 
 The following regions now have a regional IPT:
 

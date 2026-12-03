@@ -30,3 +30,34 @@ As a regional support contractor, your work complements the efforts of node mana
 * Submitting bi-monthly progress reports and participating in regular coordination calls and knowledge-sharing events with the Secretariat and/or other contractors
 * Proposing agenda items for coordination meetings to ensure regional priorities are reflected
 * Coordinating all reporting and communication through the C&C team at the GBIF Secretariat
+
+=== Alignment with GBIF strategic and implementation frameworks
+
+All regional coordination efforts, including those supported by regional support teams, are grounded in GBIF’s broader strategic direction. This is established in  https://www.gbif.org/strategic-plan [GBIF’s Strategic Framework^], and http://gbif.link/wp[Annual Work Programme^]. The Nodes Committee sets out global priorities in annual http://gbif.link/nip[Nodes Implementation Plans^]. Support team members are encouraged to familiarize themselves with these guiding documents, as they define the network’s priorities.
+
+=== Coordination and meeting structure with the GBIF Secretariat
+
+Your primary point of contact at the GBIF Secretariat is the *Community and Capacity team (C&C team)*, which oversees regional coordination and Nodes Committee support, capacity development, and community engagement. While your work may involve collaboration with other Secretariat teams—such as engineering, communications, science or data products—all reporting and coordination should be directed through the C&C team.
+
+You are expected to participate in online coordination meetings with the C&C team and other regional support teams. The meetings structure is as follows:
+
+*Monthly coordination meetings*
+
+The Secretariat will hold monthly coordination meetings with the regional support teams to ensure regular communication, alignment of activities, and effective collaboration across team members. For each meeting, one designated team member will take responsibility for preparing and circulating a written update on behalf of the team. This update should summarize the team’s key activities since the previous meeting, highlight any relevant developments or outcomes, and outline upcoming priorities and planned actions. The written summary should be shared in advance of the meeting by adding it to the joint draft agenda, allowing review of the information beforehand so that meeting time can be used for discussion and coordination.
+
+*Quarterly cross-regional support teams meetings*
+
+In addition to the monthly coordination meetings, quarterly meetings will bring together all regional support team members and representatives from the Secretariat. These meetings aim to share updates and strengthen coordination between the regional teams and the Secretariat. The chairing of the quarterly meetings will rotate among the regional teams throughout the year. Each chairing team will be responsible for preparing the agenda in collaboration with the Secretariat and facilitating the discussion during the meeting.
+
+Quarterly meeting schedule:
+* Asia support team chairs the first quarterly meeting
+* Africa support team chairs the second quarterly meeting
+* Europe and Central Asia team chairs the third quarterly meeting
+* Latin America and the Caribbean and Pacific team chairs the fourth quarterly meeting
+
+*Bi-monthly progress reports*
+
+As a regional support team member, you must individually submit a bi-monthly progress report summarizing the activities, technical support provided, outreach efforts, and any key developments or challenges. These reports should also include updates on potential contacts, institutions, or networks that could lead to formal GBIF Participation, especially in countries not currently part of the network. Many regional support team members have other roles in the GBIF community alongside their contracted work. It is important to only report on the tasks completed as part of your contracted hours within these reports. Timely sharing of this information enables the Secretariat to follow up strategically and helps strengthen GBIF’s global presence and inclusiveness. You should submit your reports via the https://gbif.fluxx.io/user_sessions/new[GBIF Grants portal^]. Your contract installments are linked to the approval of these reports by the Secretariat.
+
+
+

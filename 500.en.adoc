@@ -1,2 +1,69 @@
 [[short-id-for-section]]
-== Section/chapter title
+== Training and Capacity Development
+
+Regional support teams play an important role in developing capacity and strengthening the regional community of practice. This can be through organizing and supporting training events, as well as through ongoing mentoring and knowledge sharing between regional support teams, with the nodes in the region and other data holders and users. Throughout all engagement and training activities, there is an opportunity for encouraging people to get further involved in GBIF via all the existing capacity development mechanisms and by participating in the volunteer community of practice.
+
+=== Mentoring and knowledge exchange
+
+Your support in these areas contributes directly to one of GBIF’s core goals: strengthening the capacity of its Participants and partners to mobilize and use biodiversity data effectively. As with all activities, it is important to coordinate with national nodes and the Secretariat to ensure alignment with existing initiatives and avoid duplication.
+
+As explained above, the focus of your support is to teach others to mobilize and use data independently. You can seek ways to organize your support activities to encourage mentoring, knowledge exchange and peer learning by connecting project teams, trainers and experienced node staff. Activities such as online “office hours” and open webinars are examples of such activities.
+
+Sharing your experience with other regional support teams in the regular meetings is also an important way to support cross-regional connections and learning.
+
+=== Organizing training workshops
+
+Regional support teams are encouraged to organize online training workshops based on GBIF’s training curricula. Each region is encouraged to organize one Data Mobilization workshop and one Data Use workshop per year. In some cases, a regional support team may wish to offer an additional workshop in another language to extend the reach of training efforts. We would recommend organizing no more than three online training workshops per year to avoid overcommitment as these efforts also require support from volunteer trainers and mentors, and from the GBIF Secretariat. Discussion of dates for the next year’s events should occur during the last quarterly cross-regional meeting of the year.
+
+When organizing training events, please follow this suggested workflow:
+
+. *Workshop scheduling:* As early as possible, regional support teams will discuss their ideal dates for organizing a Data Mobilization and a Data Use workshop in the next year with the C&C team. The C&C team will advise on the best timing to avoid scheduling clashes with other GBIF community events.
+. *Workshop planning process:* Once the dates have been agreed, the GBIF Secretariat Training Officer will provide the regional support team with the necessary detailed planning documents for preparing the training event. This will include setting up a registration form with an agreed approach for participant selection, agreeing dates for preparatory activities for workshop participants and grading.
+. *Engaging volunteer trainers and mentors:* The C&C team will provide a list of possible volunteers in the region and guide the regional support team on how to engage them in the planned workshop. The goal is to engage volunteers from within the region where possible, and ensure a balance between new and experienced trainers and mentors, and a good coverage of thematic expertise. 
+. *Workshop communications and announcements:* The regional support team should complete the https://docs.google.com/forms/d/e/1FAIpQLSf9hA25_5YZ0kEcwAVKvQiqK7q-BV0N3WR2KYWcsxxpQNc-gg/viewform[“Suggest an event”^] form, including the link for registration, and alert the GBIF Secretariat communications team of their plans for the workshop. The communications team will then set up an event page on the GBIF website and plan associated promotion of the workshop via social media.
+. *Selecting participants:* The regional support team should apply their agreed approach to selecting the participants from those who completed the registration form. The team should aim to be as inclusive as possible, while taking into consideration the workload involved in mentoring and grading assignments for larger training groups. All those having registered should receive an email explanation if they are not able to join the workshop this time due to capacity constraints, ideally offering them other opportunities to engage with the regional support team in the future.
+. *Launching the workshop:* The workshop activities should be launched via email to all selected participants outlining the pre-course activities and timeline for the whole workshop. You should set up the meeting links for the online sessions. You should also inform the trainers and mentors, and consider the need for a pre-workshop online planning session to discuss roles and responsibilities.
+. *Workshop week:* During this week, you will host the online training sessions. Remember to take screenshots with all participants to share with the GBIF communications team for social media. It is important to publicly thank all volunteer trainers and mentors.You should also remind participants of the post-workshop activities, including timelines for any submissions.
+. *Post workshop evaluation:* Provide participants in each workshop with the opportunity to share feedback via an evaluation form.This can help us improve the curricula and workshop delivery in future. You will be responsible for following up with the training participants as necessary. 
+. *Certificates:* Participants in each workshop that attend at least 50% of the scheduled sessions will receive a certificate. Data Mobilization workshop participants receive a participation certificate. Data Use workshop participants receive a completion certificate. You should provide the C&C team with the list of eligible attendees in order to issue the certificates.
+. *Assignments, grading and badges:* If the workshop includes a certification, you should open the assignments submission period and communicate the instructions and deadlines to the participants. Once assignments have been received, the C&C team will distribute the exercises to you and any other trainers for grading. Grading should occur within a month of the final deadline for submissions, and earlier if possible. Badges will be issued by the Secretariat at the conclusion of the grading period.
+
+[[box-3]]
+****
+_Box 3: Training workshop timeline_
+
+****
+
+=== Tailored online training sessions and webinars
+
+You will likely receive many invitations to contribute to online events and to organize webinars for members of the regional community of practice. You are welcome to contact the C&C team and other regional support teams to request help finding reusable materials for such presentations and webinars. If the event is open to registrations (as opposed to a closed event for a specific network or community), you should work with the event organizers to fill in the “Suggest an event” form and contact the GBIF communications team to ensure that the event is promoted.
+
+=== Assisting in the development and translation of training materials
+
+The GBIF Secretariat may request your support with the development of new training materials, updates to existing resources, and translation of curricula into other languages. There are specific formats and tools for training materials and translations that you will be guided in using as needed. You are also invited to share ideas for updates, regional examples, or other improvements to GBIF’s training materials based on your experience.
+
+=== Providing support for onsite training events
+
+You may receive requests from the community to assist with onsite training workshops, conferences and events. Please discuss such opportunities as early as possible with the C&C team and before committing. The C&C team will advise on the best way to support such opportunities, remembering that the goal is to ensure an even spread of support across the region, and to engage the nodes and other volunteers in supporting regional capacity development too.
+
+=== Engaging the volunteer community of practice
+
+Throughout all your engagement activities, seek to encourage people to sign up to participate in  GBIF’s volunteer communities via the online form:
+
+* Ambassadors
+* GRSciColl editors
+* Mentors
+* Reviewers
+* Trainers
+* Translators
+
+In particular, we recommend that you invite all advanced badge awardees to join the volunteer community as mentors. This helps grow the community of practice in the region, and ideally strengthens the regional engagement in supporting future workshops.
+
+The C&C team organizes occasional online sessions for the volunteer community, which you can join and help to promote, and annually recognizes their contributions on International Volunteer Day (5 December).
+
+You will be recognized for your contributions in the community of practice as your efforts often exceed the bounds of your role as a regional support team member. Badges will be earned for the roles in which you were active during the year.
+
+
+
+
+

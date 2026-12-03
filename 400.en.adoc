@@ -1,2 +1,73 @@
 [[short-id-for-section]]
-== Section/chapter title
+== Technical Support and Helpdesk
+
+In your role, you will often be responsible for providing technical support within your region, helping individuals and institutions overcome barriers to publishing data in the GBIF network. This includes responding to questions, guiding data holders through publishing workflows, and providing practical help with the tools and systems for the mobilization and use of biodiversity data. Your support helps ensure that publishers, project teams, node staff and data users can work efficiently.
+
+You are encouraged to keep yourself up to date with the on-going GBIF developments by participating in the https://discourse.gbif.org/tag/nodessupporthour/2[Technical Support Hour for Nodes^] and https://www.gbif.org/data-use-club[Data Use Club^] sessions where these cover topics that you are not already familiar with. Note that you should balance your participation in these sessions with your other work priorities, particularly as sessions are also recorded and available online. It is helpful to be familiar with the previous topics and videos so that you can redirect others from the community to them where needed. They are available here:
+
+* Data Use Club: [https://www.gbif.org/data-use-club^]
+* Technical Support Hour for Nodes: [https://vimeo.com/showcase/10095350^]
+
+Additionally, you should be familiar with our https://techdocs.gbif.org[technical documentation^] (which includes technical details on data publishing, data use, GBIF data interpretation, and the API). The https://data-blog.gbif.org/[GBIF Data Blog^] also contains many helpful articles that can be useful references when providing technical assistance.
+
+When in doubt on how to answer technical questions, please contact [helpdesk@gbif.org].
+
+=== Office hours
+
+Based on capacity needs identified in your focus region, as well as registered demand from the community of data users and data publishers (both existing and potential), a regional support team may decide to host open Office Hours.
+
+Office Hours are recurring, informal online drop-in sessions during which interested participants can ask questions on topics related to data mobilization and use, as well as more broadly on any GBIF-related topics. The format of these sessions is open and informal.
+
+The primary aim of the Office Hours is to extend the support mechanisms available to existing and potential data users and publishers, as well as other members of the GBIF community. You may also choose to announce specific discussion topics or presentations ahead of a session to attract community interest and help structure conversations.
+
+Office Hours are accessible through a recurring Zoom link created and shared by the regional support team with the community of practice and the nodes via a regional mailing list. The regional support team is responsible for advertising upcoming sessions and informing the community of any cancellations.
+
+The frequency of the Office Hours should be determined by the regional support team based on perceived community demand and team availability. Sessions may be held weekly, every other week, or monthly, for example.
+
+In some focus regions, the informal Office Hours model may not be the most effective mechanism for engaging and supporting the community of data users and data publishers. In such cases, the regional support team is encouraged to consider alternative formats to achieve this objective. For example, the team may decide to replace Office Hours with more formal webinars.
+
+=== Supporting data publishers
+
+Providing support to data holding institutions that are interested in learning more about how to publish data through GBIF is a key component of the technical support provided by regional support teams. You are likely to receive requests from the GBIF Secretariat staff, particularly the helpdesk, and will be initiating new contacts of your own. 
+
+In providing technical support to prospective or existing data publishers, please always use your GBIF email address and copy the regional support shared mailbox. This will make it easier to share contacts between members of the team. 
+
+It is your role to explain to prospective data publishers how to https://www.gbif.org/become-a-publisher[Become a publisher^]:
+
+* If the *prospective data publisher is from a GBIF Participant country*, you should first forward the request to the node manager and ask them how they wish to proceed. In most cases, the expectation is that the node manager will provide the technical assistance to the prospective data publisher, and you will not need to be involved further. However, the node manager may request your ongoing support in providing technical assistance, in which case you can continue and keep the node manager informed of progress towards data publishing. 
+
+* If the *prospective data publisher is not from a GBIF Participant country*, you can consider whether there is an appropriate organizational node to inform about the request. You should also inform the regional representatives that you will be providing assistance. 
+
+The prospective data publishing institution will need to select a node for endorsement (typically the national or organizational node, if appropriate). If no node is selected, the GBIF helpdesk will forward the request for endorsement to the appropriate node or the GBIF Participant Node Managers Committee (PNMC). 
+
+Upon endorsement, if the publisher is from a country without a node, the GBIF helpdesk will copy the endorsement information to the respective regional support team email. The regional support team should then send the publisher a welcome and how-to-get-started-publishing email, with a copy to the regional representatives. 
+
+=== Tracking progress towards data mobilization
+
+The https://github.com/gbif/data-mobilization[Data-Mobilization GitHub repository^¨] is a publicly accessible system for the community to keep track of engagement actions and support to data holding institutions, allowing regional support teams, nodes, the GBIF helpdesk and other volunteers to work in parallel towards the publication of datasets. The regional support teams use this repository for the following functions:
+
+. Keeping track of possible datasets which could be mobilized to GBIF
+. Tracking each regional support team member’s data mobilization work
+. Collaborating with the GBIF Secretariat and the wider GBIF community on filling data gaps
+
+You should log the datasets in the Data-Mobilization repository for which you are providing data-publishing assistance and assign these to yourself. If you identify datasets of relevance to GBIF that may become relevant for mobilization in the future, please use the Suggest a Dataset tool or directly create an issue in the repository. The GBIF helpdesk maintains oversight of the repository and regularly assigns the follow up of possible datasets to nodes and the regional support teams as appropriate. If you have any issue or question about the Data Mobilization repository, please contact helpdesk@gbif.org.
+
+The issue template in the Data-Mobilization repository will guide you through describing the relevant information for each dataset entry. You should add labels as appropriate, for example to tag where the data is from, its thematic relevance etc.  Once the dataset has been published, and before you close the issue, you should add the DOI to link to the dataset within the issue. 
+
+[[box-2]]
+****
+_Box2: For the GBIF-BID regional support teams_
+
+If you are providing technical support to BID project teams, you do not need to add their dataset deliverables to the Data-Mobilization repository. 
+
+However, you should use the Data-Mobilization repository to track all other datasets that you help to mobilize and add the BID label to the issues. This BID label should be used when “the dataset is mobilized within the BID program but not a deliverable for a specific project”.
+****
+
+
+
+
+
+
+
+
+

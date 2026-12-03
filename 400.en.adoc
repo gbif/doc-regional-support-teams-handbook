@@ -44,7 +44,7 @@ Upon endorsement, if the publisher is from a country without a node, the GBIF he
 
 === Tracking progress towards data mobilization
 
-The https://github.com/gbif/data-mobilization[Data-Mobilization GitHub repository^¨] is a publicly accessible system for the community to keep track of engagement actions and support to data holding institutions, allowing regional support teams, nodes, the GBIF helpdesk and other volunteers to work in parallel towards the publication of datasets. The regional support teams use this repository for the following functions:
+The https://github.com/gbif/data-mobilization[Data-Mobilization GitHub repository^] is a publicly accessible system for the community to keep track of engagement actions and support to data holding institutions, allowing regional support teams, nodes, the GBIF helpdesk and other volunteers to work in parallel towards the publication of datasets. The regional support teams use this repository for the following functions:
 
 . Keeping track of possible datasets which could be mobilized to GBIF
 . Tracking each regional support team member’s data mobilization work
@@ -62,6 +62,71 @@ If you are providing technical support to BID project teams, you do not need to 
 
 However, you should use the Data-Mobilization repository to track all other datasets that you help to mobilize and add the BID label to the issues. This BID label should be used when “the dataset is mobilized within the BID program but not a deliverable for a specific project”.
 ****
+
+=== Reviewing datasets before their publication
+
+Regional support teams can receive requests for providing reviews of datasets before they are published. Your goal in providing this support is to teach the data publishers how to identify and address technical issues themselves in future to improve data quality, and you may wish to prioritize providing support to first time data publishers. You will need to carefully balance feedback you provide on data quality improvements with the additional time and effort required from the publisher to address the issues.
+
+In supporting dataset review, you should refer to the https://www.gbif.org/data-quality-requirements[data quality standards^] on the GBIF website, which define the required and recommended fields for each dataset type. You can also recommend the publishers to run a dataset through the GBIF https://tools.gbif.org/tools/data-validator[data validator^] before publication to ensure it can be published and to identify any data quality issues and flags. You can then help the data publishers resolve any issues and improve the quality of their dataset before publication. Refer to GBIF techdocs for further details on https://techdocs.gbif.org/en/data-processing/[data processing and quality checks^].
+
+=== Administering regional cloud-hosted Integrated Publishing Toolkit (IPT) installations
+
+Regional cloud-hosted IPTs were established as part of the 2019 work plan, Activity 1d “Develop helpdesk services for new data publishers using cloud-hosted IPT installations, managed by volunteer mentors experienced in data publishing”. The following was discussed and agreed to by the NSG:
+
+_"It is not the responsibility of the regional representative or the deputy regional representative to be the administrator of a regional IPT, however, they can help their region determine if a regional IPT is necessary within the region. It will be up to the region to decide who within their region should be the administrator(s) for a regional IPT.
+ 
+An administrator should be appointed before requesting a regional IPT to be set up. The administrator of an IPT has responsibility for setting up user accounts, adding organizations as registered publishers, registering datasets, and ensuring that users of the IPTs are provided with necessary publishing support via the regional helpdesk support networks. The idea is to teach users how to use the IPT, not to do the publishing for them.
+ 
+Technical support installing and providing software updates for regional IPTs will be provided by the Secretariat Informatics team."_
+
+The following regions now have a regional IPT:
+
+Africa: [https://cloud.gbif.org/africa/^]
+Asia: [https://cloud.gbif.org/asia/^]
+LAC: [https://cloud.gbif.org/lac/^]
+ECA: [https://cloud.gbif.org/eca/^]
+Oceania: [https://cloud.gbif.org/oceania^]
+
+As regional support team members, you will be administrators for the appropriate regional IPT alongside other administrators that may include Node managers, GBIF mentors, and regional representatives/deputies. Other administrators have agreed to take on the administration responsibility as a service as part of their participation in the community of practice. This is not tied to any current, formal role in the network, and can be considered a voluntary role.
+
+There may be situations where an administrator leaves the community or can no longer continue their administrator role. Any need for changes in the admin level access to a regional IPT should be discussed with the GBIF Secretariat helpdesk team who are responsible for granting or withdrawing admin access.
+
+=== The administration dashboard
+
+The GBIF Secretariat Informatics team is responsible for performing IPT release updates for the regional cloud-hosted IPTs. However, as an administrator, you should periodically check the Darwin Core Types and Extensions section for updates. 
+
+When a publisher is ready to publish a dataset on a regional cloud-hosted IPT, the major roles of the regional support teams are:
+
+. Adding the data publishing organization as an associated organization in the IPT
+. Providing individuals with user accounts (_Manager with or without registration rights_). For inexperienced new publishers it is recommended to assign them the role _Manager without Registration rights_ so that administrators can review the dataset before it gets registered on GBIF.
+. Providing dataset publication support (see above)
+
+NOTE: When a publisher prefers to test publish a dataset, you may offer an account on the https://ipt.gbif.org/[test IPT^] or a training IPT (only for participants on a DM course). Once their dataset is ready on a test IPT, you can guide them to transfer it to a production IPT. 
+
+=== Options for acknowledging regional support provided in published datasets
+
+Your goal in providing regional support is to strengthen the capacity of individuals and institutions to publish data without the need for ongoing technical assistance. You should therefore focus on teaching others, rather than doing the data publication for them. 
+
+There may be cases where you get more involved in reviewing, reshaping or cleaning a dataset of a given publisher, for example at the request of the GBIF Secretariat. In such cases, you may ask the publisher to add your name in the Associated parties section as a Reviewer or a Processor. 
+
+=== Global Registry of Scientific Collections - GRSciColl
+
+GBIF maintains the https://scientific-collections.gbif.org[Global Registry of Scientific Collections^], also known as GRSciColl. Regional support teams contribute to improving the access to collection information by assisting the update of data about institutions and their hosted collections in GRSciColl. The https://training.gbif.org/en/grscicoll/[GRSciColl Editor Training^] explains the editing process in detail and can guide you in getting started with this work.
+
+A https://github.com/gbif/collection-mobilization[Collection Mobilization Repository^] is maintained in GitHub by all involved (including regional support teams and other GRSciColl editors)  to track updates and to coordinate data mobilization. Each issue corresponds to an individual institutional entry in GRSciColl. When updating and supporting data mobilization through this repository, follow this workflow:
+
+* You should start by selecting and assigning yourself to a GitHub issue and the corresponding GRSciColl entry that you want  to work on from your region. You can check with [scientific-collections@gbif.org] whether the institution you want to work on is from a country within your permission scope.
+* Then you should update the information about the institution and their collections based on their webpage or other online sources directly in the GRSciColl registry. If no information is found online, you can invite the contacts of the institutions  to suggest an update to their entries or even to verify the existing information. You should note the changes made to the existing data in the respective GitHub issue as comments.
+* Next you should verify whether the institution is already a GBIF publisher and if they have published their collection data to GBIF. If not, you should establish a contact with the institution and invite them to share their data through GBIF. Templates are available for this. You can also make contact with institutions that are already GBIF data publishers to encourage them to share more data if possible. You are expected to provide any technical support needed if the institution needs help to understand the process of publishing in GBIF or support with further data mobilization.
+* You should assign appropriate labels to the institutional entries in the GitHub Collection Mobilization repository based on their data mobilization and digitization status. If the institutions agree to publish their collections to GBIF, you should track the data mobilization efforts and progress through the https://github.com/gbif/data-mobilization[GBIF Data Mobilization Repository^].
+
+
+
+ 
+
+
+
+
 
 
 

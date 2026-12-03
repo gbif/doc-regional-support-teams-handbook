@@ -7,6 +7,12 @@ This document serves as a reference for members of GBIF regional support teams. 
 
 === Overview of GBIF’s regional approach
 
+GBIF’s regional approach is central to its ability to support a globally distributed community while remaining responsive to the distinct priorities, challenges, and opportunities that exist in different parts of the world. By organizing collaboration through regional groups, GBIF fosters stronger peer-to-peer networks, encourages knowledge exchange in shared languages and cultural contexts, and helps align biodiversity data efforts with regional policy frameworks and capacity needs. This approach enhances inclusiveness and ownership across the network. 
+
+The regional structure within GBIF has evolved over time as a response to the growing diversity and maturity of its global community. Early in GBIF’s development, informal regional collaboration emerged among Participant nodes based on shared language, geography, or technical interests. Recognizing the benefits of regional coordination, the Nodes Committee formally adopted a regional model in 2011, establishing the https://www.gbif.org/contact-us/directory?group=nsg[Nodes Steering Group^] (NSG) and six regional subcommittees to improve communication, encourage collaboration, and coordinate regional input to global discussions. Each subcommittee elects a regional representative and deputy to the NSG. 
+
+As regional activities expanded—particularly around GBIF’s capacity development programmes—so did the need for practical support. In response, regional support teams were introduced in 2021 as a flexible and inclusive mechanism to assist regional representatives and strengthen the capacity of regional networks, with a primary focus on capacity development in countries that are not yet GBIF Participants. These teams, under the management of the Secretariat, have become increasingly valuable in complementing the work of Participant nodes in coordinating activities, supporting outreach, and fostering knowledge exchange at the regional level.
+
 === About your work with the GBIF community
 
 === Values

@@ -1,2 +1,58 @@
 [[short-id-for-section]]
-== Section/chapter title
+== Regional Engagement and Visibility
+
+A key part of your role as a regional support team member is to help strengthen collaboration and communication within your region among nodes, project teams, data publishers, and other stakeholders.  Your familiarity with the region’s languages, institutions, and dynamics places you in a unique position to bridge communication gaps and promote inclusive participation.
+
+=== Engaging the community of practice
+
+You may be requested to provide support to individual nodes within your regions, particularly any new nodes joining GBIF, and often with a focus on developing skills and workflows for data mobilization (see above on working with Regional Representatives and nodes).
+Your support to this broader community of practice may take many forms, including assisting regional nodes meetings, supporting multilingual outreach, and contributing to the planning and delivery of regional webinars and events. 
+The Secretariat will share opportunities for engagement with you, but you are also strongly encouraged to seek out possible opportunities via your networks and contacts for consideration during the regular coordination meetings, remembering the goal of providing an even level of support across your target region.
+
+*Examples of engagement support may include:*
+
+* Identifying possible engagement opportunities for GBIF within the region, such as conferences, hosted webinars, presentations to biodiversity-related networks. Use the https://www.gbif.org/suggest-event[Suggest an event^] on http://GBIF.org[GBIF.org^] to track events that you are involved with.
+* Assisting with event planning and logistics for regional workshops or training sessions
+* Helping translate materials or answering questions in languages other than English during webinars or meetings
+* Supporting the preparation of regional presentations
+* Providing tailored technical support to nodes within the region on request, with a focus on supporting new nodes
+* Encouraging regional participation in GBIF-led events, such as technical support hours and community webinars
+
+*Engagement for formal GBIF Participation*
+
+In some cases, your work may involve engaging with external partners or networks to expand GBIF’s reach and explore new collaboration opportunities. It is important that you know what is involved in https://www.gbif.org/become-member[becoming a GBIF Participant^].  Outreach activities that could lead to new GBIF Participants are particularly important to coordinate with the Secretariat.
+
+Please forward any possible contact details for government ministries and international organizations to the C&C team for coordination and follow up. 
+
+You may be requested to assist the Secretariat in engaging with relevant government ministries and other international organizations towards formal GBIF Participation. You may also be requested to assist in the delivery of the https://training.gbif.org/en/epn/[GBIF training on Formal Engagement and Establishing Participant Nodes^].
+
+=== Raising visibility of regional activities
+
+You also play a vital role in enhancing the visibility of regional activities and achievements. This includes helping to identify and share success stories, collecting news updates, and liaising with the GBIF Secretariat’s Communications team to ensure that regional accomplishments are recognized and promoted through appropriate channels. By supporting these efforts, you contribute to strengthening the overall visibility and impact of regional work across the GBIF network.
+
+If there is an event that is relevant to the GBIF community (and can be broadly attended) that should be featured on GBIF.org, please use the https://www.gbif.org/suggest-event[event suggestion link^] available on the website.
+
+*Examples of actions to raise visibility may include:*
+
+* Collecting and sharing updates or success stories from funded projects and node activities with the GBIF Secretariat’s Communications team
+* Contributing to the translation of news items and helping track relevant biodiversity or data-related news from the region
+* Identifying relevant regional partners, networks, or events that may offer opportunities for collaboration or cross-promotion
+
+=== Communication tools
+
+*Email using your GBIF account* should be your primary communication channel for initiating and tracking contacts, making sure to copy the regional support shared mailbox to keep a record of the team’s communications. Regional support teams are given access to a *GBIF Zoom account* dedicated to supporting online meetings and webinars.
+
+You may also wish to make use of *other informal communication tools*, such as WhatsApp, to further promote engagement in your activities. 
+
+As a regional support team, you may wish to establish a *regional mailing list* to group together contacts for your various engagement activities. Please contact the C&C team to start this process, noting that the administration of the list will become the responsibility of the regional support team once it has been set up.
+
+=== Social media
+
+The Communications team can offer guidance on social media use to help support consistent representation of GBIF and its programmes. This includes implementing GBIF’s visual identity, tailoring messages across different communication channels and providing suggestions for content types.
+
+=== Visual resources and outreach materials
+
+The Communications team has created a dedicated resource page that serves as a centralized hub for visual and communication resources tailored to regional support teams. Regional teams can https://www.gbif.org/pt/science-review[request^] communication and visual materials for events as well. 
+
+
+

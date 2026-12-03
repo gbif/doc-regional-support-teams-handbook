@@ -33,7 +33,7 @@ As a regional support contractor, your work complements the efforts of node mana
 
 === Alignment with GBIF strategic and implementation frameworks
 
-All regional coordination efforts, including those supported by regional support teams, are grounded in GBIF’s broader strategic direction. This is established in  https://www.gbif.org/strategic-plan [GBIF’s Strategic Framework^], and http://gbif.link/wp[Annual Work Programme^]. The Nodes Committee sets out global priorities in annual http://gbif.link/nip[Nodes Implementation Plans^]. Support team members are encouraged to familiarize themselves with these guiding documents, as they define the network’s priorities.
+All regional coordination efforts, including those supported by regional support teams, are grounded in GBIF’s broader strategic direction. This is established in  https://www.gbif.org/strategic-plan[GBIF’s Strategic Framework^], and http://gbif.link/wp[Annual Work Programme^]. The Nodes Committee sets out global priorities in annual http://gbif.link/nip[Nodes Implementation Plans^]. Support team members are encouraged to familiarize themselves with these guiding documents, as they define the network’s priorities.
 
 === Coordination and meeting structure with the GBIF Secretariat
 
@@ -59,5 +59,32 @@ Quarterly meeting schedule:
 
 As a regional support team member, you must individually submit a bi-monthly progress report summarizing the activities, technical support provided, outreach efforts, and any key developments or challenges. These reports should also include updates on potential contacts, institutions, or networks that could lead to formal GBIF Participation, especially in countries not currently part of the network. Many regional support team members have other roles in the GBIF community alongside their contracted work. It is important to only report on the tasks completed as part of your contracted hours within these reports. Timely sharing of this information enables the Secretariat to follow up strategically and helps strengthen GBIF’s global presence and inclusiveness. You should submit your reports via the https://gbif.fluxx.io/user_sessions/new[GBIF Grants portal^]. Your contract installments are linked to the approval of these reports by the Secretariat.
 
+=== Cross-regional knowledge sharing
+
+To strengthen collaboration and learning across regions, the regional support teams organize regular cross-regional knowledge exchange online meetings. These sessions provide a valuable opportunity to share examples, workflows, tools, and approaches that have proven successful in different regional contexts. By exchanging best practices, teams can gain fresh ideas and inspiration to adapt and improve their own support activities. You are encouraged to think of topics and ideas you would like to share in this way.
+
+In addition to these knowledge-sharing meetings, you may be invited to support or observe training events organized by regional support teams in other regions. Participating in these sessions allows you to see online workshops in action and build connections with peers across the GBIF network. Such cross-regional engagement fosters a collaborative spirit, encourages innovation, and helps create a more cohesive and resilient global community.
+
+=== Working with regional representatives and nodes
+
+https://www.gbif.org/contact-us/directory?group=nsg[Regional representatives^] are elected members of the NSG who coordinate activities, represent the interests of their regions, and act as key liaisons between the regional network and the Secretariat. As a regional support contractor, you are expected to work in close collaboration with the regional representative to share tasks, co-develop regional activities, and maintain regular communication with nodes across the region. The C&C team will initiate online meetings between the regional support teams and the regional representatives when any new members join to facilitate introductions and discussions. 
+
+It is important that you follow the guidance of the regional representatives, who are responsible for coordinating the region’s input to GBIF governance and aligning activities with regional priorities. The regional representatives will often set the agenda for engagement and should be kept informed of all significant activities or contacts in the region. It is good practice to inform the regional representatives when you receive requests for assistance from nodes in your region.
+
+When engaging with institutions or individuals in GBIF Participant countries, activities should always be coordinated with the relevant national node. Nodes are the authoritative contact point within their countries, and they must have clear oversight of any outreach, support, or engagement involving national audiences. Maintaining open communication and respecting the leadership of both the regional representatives and national nodes is essential to GBIF’s distributed, collaborative approach and helps ensure consistency, trust, and alignment across all levels of the network. 
+
+=== Engagement with GBIF-led programmes and support for GBIF-funded projects
+
+GBIF runs capacity development programmes, such as the Biodiversity Information for Development (BID) programme and the Capacity Enhancement Support Programme (CESP). Regional support team members may be invited to contribute to programmes and projects implemented by the Secretariat in several capacities throughout the project lifecycle. 
+
+When the Secretariat opens calls for proposals, the regional support team members will be encouraged to promote these within their networks with appropriate contacts. Regional support teams may also be asked to help address questions from applicants as they prepare proposals, either by emails or during live Q&A sessions.  
+
+During the project selection phase, team members may be asked to participate as reviewers, providing independent assessments of project proposals, or to serve as members of the selection panel responsible for evaluating and recommending projects for funding. It is important to declare any conflicts of interest that would impact your ability to act as reviewers for any given call for proposals.
+
+Once projects have been selected for funding by GBIF, regional support team members may also play a supportive role during the implementation phase. In this capacity, they may provide guidance and advice to project leads, helping them navigate technical, regional, or coordination-related aspects of their work. This support may include offering feedback, facilitating connections with relevant networks or expertise, and assisting with challenges that arise during project implementation. Through these contributions, regional support team members help ensure that funded projects are well supported and aligned with GBIF’s broader objectives.
+
+The role of the regional support teams should be seen as capacity development, and focused on supporting the project teams in becoming able to deliver on their project objectives themselves, rather than getting directly involved in implementing the project on their behalf. This can be a difficult balance to achieve, and if you are unsure about how to proceed, please discuss this with the C&C team.
+
+In some cases, regional support team members may be approached by members of the GBIF network to become involved in project proposals outside of their regional support contracted role. Please inform the C&C team of any such arrangements to avoid any conflict of interest situations with regards to your roles in supporting other project proposals and funded projects.
 
 

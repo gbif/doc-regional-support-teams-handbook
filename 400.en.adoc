@@ -10,7 +10,7 @@ You are encouraged to keep yourself up to date with the on-going GBIF developmen
 
 Additionally, you should be familiar with our https://techdocs.gbif.org[technical documentation^] (which includes technical details on data publishing, data use, GBIF data interpretation, and the API). The https://data-blog.gbif.org/[GBIF Data Blog^] also contains many helpful articles that can be useful references when providing technical assistance.
 
-When in doubt on how to answer technical questions, please contact [helpdesk@gbif.org].
+When in doubt on how to answer technical questions, please contact helpdesk@gbif.org.
 
 === Office hours
 
@@ -81,11 +81,11 @@ Technical support installing and providing software updates for regional IPTs wi
 
 The following regions now have a regional IPT:
 
-Africa: [https://cloud.gbif.org/africa/^]
-Asia: [https://cloud.gbif.org/asia/^]
-LAC: [https://cloud.gbif.org/lac/^]
-ECA: [https://cloud.gbif.org/eca/^]
-Oceania: [https://cloud.gbif.org/oceania^]
+Africa: https://cloud.gbif.org/africa/
+Asia: https://cloud.gbif.org/asia/
+LAC: https://cloud.gbif.org/lac/
+ECA: https://cloud.gbif.org/eca/
+Oceania: https://cloud.gbif.org/oceania/
 
 As regional support team members, you will be administrators for the appropriate regional IPT alongside other administrators that may include Node managers, GBIF mentors, and regional representatives/deputies. Other administrators have agreed to take on the administration responsibility as a service as part of their participation in the community of practice. This is not tied to any current, formal role in the network, and can be considered a voluntary role.
 

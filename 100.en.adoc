@@ -1,9 +1,9 @@
 [[intro]]
 == Introduction 
 
-=== Welcome
-
 === Purpose of the handbook
+
+This document serves as a reference for members of GBIF regional support teams. It provides clarity on your role within the GBIF community, offers practical tools and templates, and outlines processes for effective coordination, reporting, and collaboration. You are encouraged to https://github.com/gbif/doc-regional-support-teams-handbook/issues[suggest additions and edits^] to this handbook so that it can stay up to date with the progress made by regional support teams over time.
 
 === Overview of GBIF’s regional approach
 

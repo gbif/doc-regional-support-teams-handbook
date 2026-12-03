@@ -1,4 +1,9 @@
 [[short-id]]
-== Section/chapter title 
+== Roles and Responsibilities 
 
+=== Scope of support
 
+As a regional support contractor, your work complements the efforts of node managers, regional representatives, and the Secretariat by providing targeted support that enhances regional engagement, technical assistance, and community development. Your goal should be to provide an even level of support across your target region, independently of where you are located, recognizing that this may sometimes result in prioritizing actions to engage new partners over local requests for support from your current network. Remember that there are volunteers who can be engaged where demands exceed your capacity to provide support. Your responsibilities include:
+
+*Regional Engagement and Visibility*
+Facilitating regional communities of practice through regular meetings and active engagement with project teams, data publishers, and stakeholders
